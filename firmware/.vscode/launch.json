@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SensorTest ST-LINK V2",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "deviceName": "STM32F334R8",
+            "deviceCore": "Cortex-M4",
+            "cwd": "${workspaceFolder}/SensorTest",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/SensorTest/build/Debug/SensorTest.elf"
+                }
+            ]
+        }
+    ]
+}
