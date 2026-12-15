@@ -57,13 +57,13 @@
     "zone_display_mode": 0
   },
   "git": {
-    "integration_disabled": true,
+    "integration_disabled": false,
     "repo_type": "",
     "repo_username": "",
     "ssh_key": ""
   },
   "meta": {
-    "filename": "inverted pendulum.kicad_prl",
+    "filename": "Shield.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
