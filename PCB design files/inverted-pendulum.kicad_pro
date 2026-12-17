@@ -472,7 +472,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Shield.kicad_pro",
+    "filename": "inverted-pendulum.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -627,8 +627,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Shield.kicad_sch",
-        "name": "Shield",
+        "filename": "inverted-pendulum.kicad_sch",
+        "name": "inverted-pendulum",
         "uuid": "d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
       }
     ],
@@ -638,7 +638,7 @@
   "sheets": [
     [
       "d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780",
-      "Shield"
+      "inverted-pendulum"
     ]
   ],
   "text_variables": {},
