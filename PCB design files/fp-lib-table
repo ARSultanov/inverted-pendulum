@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "Shield")(type "KiCad")(uri "${KIPRJMOD}/Shield.pretty")(options "")(descr "Kangnex WJ2EDGR 5.08 mm"))
+)
