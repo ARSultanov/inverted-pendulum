@@ -2846,12 +2846,12 @@
 		(uuid "03d12f97-fbf9-4e08-be8f-aaf82592e0a1")
 	)
 	(no_connect
-		(at 77.47 144.78)
-		(uuid "238821ad-c4c5-4014-87d1-da6b0183fd7a")
+		(at 119.38 137.16)
+		(uuid "129de410-d0b6-44fc-aa64-b3f62d6b958a")
 	)
 	(no_connect
-		(at 161.29 144.78)
-		(uuid "24d04459-3964-4010-9e2d-5d4163413289")
+		(at 77.47 144.78)
+		(uuid "238821ad-c4c5-4014-87d1-da6b0183fd7a")
 	)
 	(no_connect
 		(at 35.56 142.24)
@@ -2927,6 +2927,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 144.78) (xy 161.29 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01e81f74-873f-43d3-a708-25eed2571de6")
+	)
+	(wire
+		(pts
 			(xy 190.5 30.48) (xy 196.85 30.48)
 		)
 		(stroke
@@ -2964,16 +2974,6 @@
 			(type default)
 		)
 		(uuid "101ab99f-906a-40ab-a8c4-4c435df37c4e")
-	)
-	(wire
-		(pts
-			(xy 119.38 137.16) (xy 114.3 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "145b7cae-b54f-4473-933b-384630a50f72")
 	)
 	(wire
 		(pts
@@ -3157,6 +3157,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 63.5) (xy 132.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cea7b2e-29ff-45ce-a125-290b071e0d73")
+	)
+	(wire
+		(pts
 			(xy 139.7 63.5) (xy 139.7 66.04)
 		)
 		(stroke
@@ -3274,16 +3284,6 @@
 			(type default)
 		)
 		(uuid "3c37b639-d6c8-41be-9d41-03a28a456b5e")
-	)
-	(wire
-		(pts
-			(xy 127 63.5) (xy 132.08 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c38639d-30ac-4e70-b775-4d6fc1710029")
 	)
 	(wire
 		(pts
@@ -3464,16 +3464,6 @@
 			(type default)
 		)
 		(uuid "6ab0876e-5597-4df4-b370-d4f374597dfc")
-	)
-	(wire
-		(pts
-			(xy 55.88 114.3) (xy 71.12 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c65e03a-3ec0-4667-8f64-6712c24bdca7")
 	)
 	(wire
 		(pts
@@ -3667,6 +3657,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 33.02) (xy 132.08 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a959fdb0-e001-4ee7-a815-a98f869308f7")
+	)
+	(wire
+		(pts
 			(xy 142.24 33.02) (xy 139.7 33.02)
 		)
 		(stroke
@@ -3683,7 +3683,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aa658b79-40c2-47bf-8f63-27ff886bbc71")
+		(uuid "afda6e5a-2205-4c91-b01b-e762ce1535f8")
 	)
 	(wire
 		(pts
@@ -3694,6 +3694,16 @@
 			(type default)
 		)
 		(uuid "b06c3277-ab66-446f-b536-ebe8b0df88a5")
+	)
+	(wire
+		(pts
+			(xy 55.88 114.3) (xy 71.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b90252-6669-41a0-9fd6-8a8037b1b25c")
 	)
 	(wire
 		(pts
@@ -3724,16 +3734,6 @@
 			(type default)
 		)
 		(uuid "b92941da-4f65-4b56-a9bc-eebdfe9eb03c")
-	)
-	(wire
-		(pts
-			(xy 127 33.02) (xy 132.08 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb9460d2-48f7-40a0-94d9-1f0bcabf26ad")
 	)
 	(wire
 		(pts
@@ -4101,31 +4101,9 @@
 			)
 		)
 	)
-	(global_label "PA9"
-		(shape bidirectional)
-		(at 114.3 137.16 180)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify right)
-		)
-		(uuid "1cc1b191-814f-423c-b575-0439a195fd8d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.3 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "ENC_A"
 		(shape input)
-		(at 71.12 111.76 0)
+		(at 71.12 114.3 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4135,7 +4113,7 @@
 		)
 		(uuid "2ff6c6c4-010a-4ff8-a969-3c4d75a9ae5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.5491 111.76 0)
+			(at 76.5491 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4197,7 +4175,7 @@
 	)
 	(global_label "PB5"
 		(shape input)
-		(at 127 63.5 180)
+		(at 127 33.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4207,7 +4185,7 @@
 		)
 		(uuid "48963b29-94df-4dbc-ad56-ba7764884a12")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.4443 63.5 0)
+			(at 121.4443 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4316,7 +4294,7 @@
 		)
 	)
 	(global_label "PB10"
-		(shape input)
+		(shape bidirectional)
 		(at 127 96.52 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4327,7 +4305,7 @@
 		)
 		(uuid "5f0ce929-41b2-4d1b-91ee-2beb474fc8da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.8376 96.52 0)
+			(at 117.9445 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4341,7 +4319,7 @@
 	)
 	(global_label "ENC_B"
 		(shape input)
-		(at 71.12 114.3 0)
+		(at 71.12 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4351,7 +4329,7 @@
 		)
 		(uuid "69408120-536d-47b4-8094-fdbf725ba112")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.3059 114.3 0)
+			(at 76.3059 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4364,7 +4342,7 @@
 		)
 	)
 	(global_label "DIR-"
-		(shape input)
+		(shape bidirectional)
 		(at 154.94 55.88 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4375,7 +4353,7 @@
 		)
 		(uuid "70548316-1c24-4aac-9cb2-1bf64d88e888")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.8592 55.88 0)
+			(at 163.7537 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4388,8 +4366,8 @@
 		)
 	)
 	(global_label "PB4"
-		(shape input)
-		(at 127 33.02 180)
+		(shape bidirectional)
+		(at 127 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4399,7 +4377,7 @@
 		)
 		(uuid "71330416-4cdf-4626-a76c-7154b0b912fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.3227 33.02 0)
+			(at 119.154 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4408,6 +4386,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "PB3"
+		(shape bidirectional)
+		(at 156.21 144.78 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "71ddeca1-4c86-458a-a7e3-d585e7f1d261")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4433,7 +4433,7 @@
 			)
 		)
 	)
-	(global_label "PA9"
+	(global_label "PB3"
 		(shape input)
 		(at 106.68 64.77 0)
 		(fields_autoplaced yes)
@@ -4445,7 +4445,7 @@
 		)
 		(uuid "a725f9a5-1e6a-470d-971b-ba82952fb31c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.1091 64.77 0)
+			(at 113.4147 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4482,7 +4482,7 @@
 		)
 	)
 	(global_label "PUL-"
-		(shape input)
+		(shape bidirectional)
 		(at 154.94 25.4 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4493,7 +4493,7 @@
 		)
 		(uuid "bd99973f-ad5a-4e39-bb58-0b746003f310")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.3456 25.4 0)
+			(at 164.2375 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4506,7 +4506,7 @@
 		)
 	)
 	(global_label "PUL-"
-		(shape input)
+		(shape bidirectional)
 		(at 184.15 27.94 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4517,7 +4517,7 @@
 		)
 		(uuid "bfac469d-f41b-4687-a1c5-1c309fbe9131")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.7444 27.94 0)
+			(at 174.8525 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4644,7 +4644,7 @@
 		)
 	)
 	(global_label "ENA-"
-		(shape input)
+		(shape bidirectional)
 		(at 154.94 88.9 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4655,7 +4655,7 @@
 		)
 		(uuid "e9a633f3-1d26-46b6-b6ba-2fc4472585de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.4672 88.9 0)
+			(at 164.177 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4760,7 +4760,7 @@
 			(uuid "ae2b668d-dd46-4653-be2e-4644fab4e10f")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR010")
 					(unit 1)
@@ -4842,7 +4842,7 @@
 			(uuid "b04ac74b-2f8b-450c-8b85-1873be6c6e14")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "C1")
 					(unit 1)
@@ -4921,7 +4921,7 @@
 			(uuid "9f039ff2-369d-4d66-bf5d-d44b0e19477f")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR023")
 					(unit 1)
@@ -5010,7 +5010,7 @@
 			(uuid "7309ae42-1653-4033-ba13-416a1b3cc1ea")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "U2")
 					(unit 1)
@@ -5089,7 +5089,7 @@
 			(uuid "16817f1e-04bb-45b8-80ca-6e860ec71f69")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR028")
 					(unit 1)
@@ -5168,7 +5168,7 @@
 			(uuid "283c015e-8b14-4c35-b9c7-f05ad6fc0cb8")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR012")
 					(unit 1)
@@ -5262,7 +5262,7 @@
 			(uuid "648d23ea-46d8-412e-b0e4-3d91b6c2a429")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J5")
 					(unit 1)
@@ -5344,7 +5344,7 @@
 			(uuid "3c4b59f1-fe3a-46ee-88bb-37bcb27caa8e")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R2")
 					(unit 1)
@@ -5430,7 +5430,7 @@
 			(uuid "24517d30-ca8b-43fa-83fe-dbc3bca36d17")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J3")
 					(unit 1)
@@ -5512,7 +5512,7 @@
 			(uuid "ea90aea0-a3a6-48fc-9cb0-50d050c15e0c")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R12")
 					(unit 1)
@@ -5591,7 +5591,7 @@
 			(uuid "78b6c87b-542c-45e7-8cef-2e01ab2ee0ae")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR019")
 					(unit 1)
@@ -5670,7 +5670,7 @@
 			(uuid "21d26b0c-41a8-4162-804e-cd9e5cc62aaf")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR08")
 					(unit 1)
@@ -5752,7 +5752,7 @@
 			(uuid "00d9c583-02e3-4bc0-a28f-1cb98ceec631")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R11")
 					(unit 1)
@@ -5791,7 +5791,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
 			(at 124.46 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5853,7 +5853,7 @@
 			(uuid "28d94e7c-5ec7-4188-9476-a26c4971501c")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J8")
 					(unit 1)
@@ -5932,7 +5932,7 @@
 			(uuid "036e7b92-480f-4f33-88f6-d70b9942afb9")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR07")
 					(unit 1)
@@ -6011,7 +6011,7 @@
 			(uuid "fb4661f4-a250-4d3b-8aa4-6b71b1628b45")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR013")
 					(unit 1)
@@ -6053,7 +6053,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
 			(at 152.4 65.405 0)
 			(hide yes)
 			(show_name no)
@@ -6121,7 +6121,7 @@
 			(uuid "c1fb3cfb-5129-453c-abc5-1a0af3fd21fd")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "Q2")
 					(unit 1)
@@ -6200,7 +6200,7 @@
 			(uuid "6b62bbca-681e-45be-9cf3-8d6d8f5e78af")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR05")
 					(unit 1)
@@ -6279,7 +6279,7 @@
 			(uuid "a60975f8-2008-4913-affd-e84690a94e2e")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR015")
 					(unit 1)
@@ -6318,7 +6318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 166.37 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6374,7 +6374,7 @@
 			(uuid "02e42777-352e-40e9-ad2a-ebbc0ce53a3d")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J9")
 					(unit 1)
@@ -6453,7 +6453,7 @@
 			(uuid "2e994ff6-9adc-4c48-80e8-fa0cc589e12a")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR026")
 					(unit 1)
@@ -6532,7 +6532,7 @@
 			(uuid "25a1a7e7-5ee8-4213-b079-f3739f11a745")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR06")
 					(unit 1)
@@ -6611,7 +6611,7 @@
 			(uuid "606a91a6-5f21-465e-8e59-c23a59c1783f")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR03")
 					(unit 1)
@@ -6650,7 +6650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
 			(at 82.55 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6700,7 +6700,7 @@
 			(uuid "ca7108cd-89db-402e-ab66-1c1f2e93d79f")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J7")
 					(unit 1)
@@ -6779,7 +6779,7 @@
 			(uuid "71cd2450-a16d-47dc-b90a-500dae47962a")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR021")
 					(unit 1)
@@ -6859,7 +6859,7 @@
 			(uuid "2852edfb-1777-480e-84b2-a5f6c767970f")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R9")
 					(unit 1)
@@ -6938,7 +6938,7 @@
 			(uuid "b8a30942-561b-419a-b12c-7303f73a34b5")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR014")
 					(unit 1)
@@ -6977,7 +6977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7033,7 +7033,7 @@
 			(uuid "dc25196d-6829-480a-88a6-48100525193f")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J6")
 					(unit 1)
@@ -7122,7 +7122,7 @@
 			(uuid "20ef2e53-f2e7-4dc9-9dc1-507769a361a5")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "U1")
 					(unit 1)
@@ -7201,7 +7201,7 @@
 			(uuid "d4b7b299-fe10-43b7-be99-dd1dcb508b42")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR027")
 					(unit 1)
@@ -7296,7 +7296,7 @@
 			(uuid "ffa2f674-14ec-424d-b643-14446c73c991")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J4")
 					(unit 1)
@@ -7375,7 +7375,7 @@
 			(uuid "42286ea0-353b-4c61-87c7-e53b999e8fa1")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR020")
 					(unit 1)
@@ -7454,7 +7454,7 @@
 			(uuid "4b9a5020-7d33-4496-b2a3-4e6c6f2530f2")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR018")
 					(unit 1)
@@ -7534,7 +7534,7 @@
 			(uuid "b6fc657a-e3ca-458a-9fb5-8b4d56ae1436")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R5")
 					(unit 1)
@@ -7614,7 +7614,7 @@
 			(uuid "100ee543-55c9-40c7-9620-802bb5731e29")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R7")
 					(unit 1)
@@ -7696,7 +7696,7 @@
 			(uuid "08585f39-1694-4aaf-a474-2b5733a2f94b")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R10")
 					(unit 1)
@@ -7778,7 +7778,7 @@
 			(uuid "ef849486-f5bc-45f5-90ab-26c7dc482778")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R4")
 					(unit 1)
@@ -7857,7 +7857,7 @@
 			(uuid "ebcbf764-d12c-4abf-acbe-68b5c62b9d47")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR09")
 					(unit 1)
@@ -7936,7 +7936,7 @@
 			(uuid "517274bd-378e-4199-a6ed-f64d8c570d39")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR017")
 					(unit 1)
@@ -7978,7 +7978,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
 			(at 152.4 34.925 0)
 			(hide yes)
 			(show_name no)
@@ -8046,7 +8046,7 @@
 			(uuid "06a89429-139d-4dd0-81a1-915b8288b9c8")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "Q1")
 					(unit 1)
@@ -8088,7 +8088,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
 			(at 152.4 98.425 0)
 			(hide yes)
 			(show_name no)
@@ -8156,7 +8156,7 @@
 			(uuid "85c6f234-2858-4bfe-b1f7-8d8e817de796")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "Q3")
 					(unit 1)
@@ -8235,7 +8235,7 @@
 			(uuid "e4b1b902-f2c2-4078-86b4-3ed52506abe3")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR024")
 					(unit 1)
@@ -8314,7 +8314,7 @@
 			(uuid "fb629a82-0c20-46ba-af16-c9e0be2aebc1")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR04")
 					(unit 1)
@@ -8396,7 +8396,7 @@
 			(uuid "7cd687d1-ae9f-4ce0-a924-04960c9da686")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R6")
 					(unit 1)
@@ -8482,7 +8482,7 @@
 			(uuid "3bd4b005-2757-495b-abd2-5b67fe45b27f")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J2")
 					(unit 1)
@@ -8561,7 +8561,7 @@
 			(uuid "46188a9c-8f9e-4a07-a351-32230805480b")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR022")
 					(unit 1)
@@ -8602,7 +8602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
 			(at 26.67 27.94 180)
 			(hide yes)
 			(show_name no)
@@ -8642,7 +8642,7 @@
 			(uuid "06baf758-c732-4efd-961f-c64e89eb596c")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J1")
 					(unit 1)
@@ -8722,7 +8722,7 @@
 			(uuid "0adcd773-08dc-4bfe-98aa-a52abc24d6a6")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R1")
 					(unit 1)
@@ -8802,7 +8802,7 @@
 			(uuid "5885610f-6cd8-4478-b807-6c9b8ac30ea7")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R3")
 					(unit 1)
@@ -8881,7 +8881,7 @@
 			(uuid "635061b0-443c-40eb-bc87-f8be227b02cc")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR025")
 					(unit 1)
@@ -8963,7 +8963,7 @@
 			(uuid "bb620385-624d-4fc4-9d1d-ba30fcf748e7")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R8")
 					(unit 1)
@@ -9042,7 +9042,7 @@
 			(uuid "42cfcf1c-9e7e-43ea-9e5d-46811e95ffc8")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR011")
 					(unit 1)
@@ -9124,7 +9124,7 @@
 			(uuid "0fc49f35-7906-46b8-8116-f13c55c90b25")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "C2")
 					(unit 1)
@@ -9203,7 +9203,7 @@
 			(uuid "73820f64-4a11-493c-a410-d13356bac390")
 		)
 		(instances
-			(project "Shield"
+			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "#PWR016")
 					(unit 1)

@@ -1,0 +1,22 @@
+# KiCad local settings, locks and backups
+*.kicad_prl
+*.lck
+*~
+*.bak
+*-backups/
+_autosave-*
+fp-info-cache
+.history/
+*.log
+*.tmp
+
+# Generated PCB files
+/PCB design files/Fabrication outputs/
+*.gbr
+*.gbrjob
+*.drl
+*.rpt
+
+# Windows
+Thumbs.db
+Desktop.ini
