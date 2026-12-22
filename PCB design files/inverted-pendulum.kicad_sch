@@ -5,164 +5,6 @@
 	(uuid "d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -2210,7 +2052,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:BC337"
+		(symbol "Transistor_BJT:BC547"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -2231,7 +2073,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "BC337"
+			(property "Value" "BC547"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2255,7 +2097,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2267,7 +2109,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
+			(property "Description" "0.1A Ic, 45V Vce, Small Signal NPN Transistor, TO-92"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2322,7 +2164,7 @@
 					)
 				)
 			)
-			(symbol "BC337_0_1"
+			(symbol "BC547_0_1"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy 0.635 0)
@@ -2359,7 +2201,7 @@
 					)
 				)
 			)
-			(symbol "BC337_1_1"
+			(symbol "BC547_1_1"
 				(polyline
 					(pts
 						(xy 0.635 0.635) (xy 2.54 2.54)
@@ -2707,6 +2549,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "ENA+"
 		(exclude_from_sim no)
@@ -2764,10 +2721,22 @@
 		(uuid "e9a93764-f0a2-4a80-891c-ac166d3a67c3")
 	)
 	(junction
+		(at 34.29 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "067329d7-c7d3-4594-afc5-d9cd5e91fac0")
+	)
+	(junction
 		(at 139.7 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1617aa68-4d8e-4bac-ac71-5edac54adfc2")
+	)
+	(junction
+		(at 24.13 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "226c4f84-6f37-4e40-9e97-e975e36d0bec")
 	)
 	(junction
 		(at 149.86 73.66)
@@ -2806,6 +2775,12 @@
 		(uuid "71598402-2cdb-4b42-8891-0718daa2e50d")
 	)
 	(junction
+		(at 30.48 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a292255-55ca-4fe0-b544-cdb34b36668c")
+	)
+	(junction
 		(at 190.5 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2816,6 +2791,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e4cdc87-56ed-4779-b68a-8cf0b508f006")
+	)
+	(junction
+		(at 34.29 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4eb5ba2-d85e-4435-9136-df7cb008d5eb")
 	)
 	(junction
 		(at 29.21 152.4)
@@ -3317,6 +3298,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 25.4) (xy 41.91 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "451c6f70-912f-4ab9-9034-6473be78f99e")
+	)
+	(wire
+		(pts
 			(xy 77.47 137.16) (xy 72.39 137.16)
 		)
 		(stroke
@@ -3587,6 +3578,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 152.4) (xy 19.05 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93a70c77-7eca-4726-91ab-672f7db351e2")
+	)
+	(wire
+		(pts
 			(xy 35.56 149.86) (xy 29.21 149.86)
 		)
 		(stroke
@@ -3777,6 +3778,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 30.48) (xy 34.29 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c11df63d-ac3b-4f26-a3a0-09178c3f4909")
+	)
+	(wire
+		(pts
 			(xy 57.15 33.02) (xy 57.15 30.48)
 		)
 		(stroke
@@ -3907,6 +3918,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 144.78) (xy 27.94 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de51a584-895e-48e3-b0f8-7c45d6f8463a")
+	)
+	(wire
+		(pts
 			(xy 95.25 64.77) (xy 106.68 64.77)
 		)
 		(stroke
@@ -3974,6 +3995,16 @@
 			(type default)
 		)
 		(uuid "ee1b49e5-80be-4c0f-bbd1-2c35697429fe")
+	)
+	(wire
+		(pts
+			(xy 24.13 147.32) (xy 19.05 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef190aca-bf61-4fa3-8ca1-4b2fb8926d1d")
 	)
 	(wire
 		(pts
@@ -4054,6 +4085,16 @@
 			(type default)
 		)
 		(uuid "fab6b620-43c1-4066-9bb1-51ce8092cafd")
+	)
+	(wire
+		(pts
+			(xy 34.29 30.48) (xy 41.91 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc4e5ba5-d19c-4567-aa69-2c8be6b85ea2")
 	)
 	(global_label "LS_OUT2"
 		(shape input)
@@ -4802,7 +4843,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 185.42 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5304,7 +5345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 95.25 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5347,6 +5388,81 @@
 			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 19.05 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2c3aa5b3-6a53-417e-9004-d1082de94bde")
+		(property "Reference" "#FLG05"
+			(at 19.05 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 19.05 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 19.05 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4288b5b2-f461-4a76-908c-ebc8fb2e3f76")
+		)
+		(instances
+			(project "inverted-pendulum"
+				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -5472,7 +5588,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 55.88 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5712,7 +5828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5856,6 +5972,81 @@
 			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 27.94 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4aabc42b-3b25-4bbb-a0f4-31638effb43a")
+		(property "Reference" "#FLG04"
+			(at 27.94 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 27.94 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 27.94 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cff6d2c2-5fd7-49c0-a275-e0bd836a3862")
+		)
+		(instances
+			(project "inverted-pendulum"
+				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -6020,7 +6211,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC337")
+		(lib_id "Transistor_BJT:BC547")
 		(at 147.32 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -6042,7 +6233,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC337"
+		(property "Value" "BC547"
 			(at 152.4 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6066,7 +6257,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
 			(at 147.32 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6078,7 +6269,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
+		(property "Description" "0.1A Ic, 45V Vce, Small Signal NPN Transistor, TO-92"
 			(at 147.32 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6819,7 +7010,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 134.62 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -7305,6 +7496,81 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 19.05 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8646f3d9-4f64-41cc-9162-37207d097517")
+		(property "Reference" "#FLG03"
+			(at 19.05 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 19.05 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 19.05 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b8ce041-a753-4510-a97d-197049710626")
+		)
+		(instances
+			(project "inverted-pendulum"
+				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND1")
 		(at 34.29 30.48 0)
 		(mirror y)
@@ -7494,7 +7760,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 134.62 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7574,7 +7840,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 134.62 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7623,6 +7889,81 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 41.91 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2a4b31a-4403-4566-963d-8cad8e6d04f1")
+		(property "Reference" "#FLG02"
+			(at 41.91 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 41.91 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 41.91 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61063db5-e6e4-4178-a5f2-83f9262b99cb")
+		)
+		(instances
+			(project "inverted-pendulum"
+				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 139.7 101.6 180)
 		(unit 1)
@@ -7656,7 +7997,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 139.7 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7738,7 +8079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 95.25 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7945,7 +8286,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC337")
+		(lib_id "Transistor_BJT:BC547")
 		(at 147.32 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -7967,7 +8308,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC337"
+		(property "Value" "BC547"
 			(at 152.4 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7991,7 +8332,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
 			(at 147.32 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8003,7 +8344,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
+		(property "Description" "0.1A Ic, 45V Vce, Small Signal NPN Transistor, TO-92"
 			(at 147.32 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8055,7 +8396,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC337")
+		(lib_id "Transistor_BJT:BC547")
 		(at 147.32 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -8077,7 +8418,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC337"
+		(property "Value" "BC547"
 			(at 152.4 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8101,7 +8442,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
 			(at 147.32 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8113,7 +8454,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
+		(property "Description" "0.1A Ic, 45V Vce, Small Signal NPN Transistor, TO-92"
 			(at 147.32 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8159,6 +8500,81 @@
 			(project "inverted-pendulum"
 				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
 					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 41.91 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c07080cc-e04c-4cca-bbaf-09ee5ac5c861")
+		(property "Reference" "#FLG01"
+			(at 41.91 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 41.91 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 41.91 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f333c9a-5312-4a4e-afcd-41dc94d8be96")
+		)
+		(instances
+			(project "inverted-pendulum"
+				(path "/d897ebcc-0b18-4c51-a2fd-fbd5dcfc8780"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -8356,7 +8772,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 139.7 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8570,8 +8986,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 26.67 27.94 180)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 26.67 27.94 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8591,7 +9008,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "Conn_01x03"
 			(at 24.13 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8602,7 +9019,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+		(property "Footprint" "TerminalBlock_MetzConnect:TerminalBlock_MetzConnect_Type073_RT02603HBLU_1x03_P5.08mm_Horizontal"
 			(at 26.67 27.94 180)
 			(hide yes)
 			(show_name no)
@@ -8624,7 +9041,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 26.67 27.94 180)
 			(hide yes)
 			(show_name no)
@@ -8640,6 +9057,9 @@
 		)
 		(pin "2"
 			(uuid "06baf758-c732-4efd-961f-c64e89eb596c")
+		)
+		(pin "3"
+			(uuid "eb4f3f73-7faa-44b8-a24f-afd1012aa929")
 		)
 		(instances
 			(project "inverted-pendulum"
@@ -8682,7 +9102,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8762,7 +9182,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8923,7 +9343,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 139.7 68.58 0)
 			(hide yes)
 			(show_name no)

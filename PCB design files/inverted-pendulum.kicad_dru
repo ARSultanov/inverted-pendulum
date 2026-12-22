@@ -1,0 +1,7 @@
+(version 1)
+(rule "R2 PB3 local spacing"
+ (condition "A.NetName == 'PB3' && B.memberOfFootprint('R2')")
+ (constraint clearance (min 0.25mm)))
+(rule "R11 ENC_A local spacing"
+ (condition "A.NetName == 'ENC_A' && B.memberOfFootprint('R11')")
+ (constraint clearance (min 0.25mm)))
