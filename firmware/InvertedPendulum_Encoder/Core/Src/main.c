@@ -22,6 +22,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "encoder.h"
+#include "rail.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -41,6 +42,7 @@
 
 /* Private variables ---------------------------------------------------------*/
 TIM_HandleTypeDef htim2;
+TIM_HandleTypeDef htim16;
 
 UART_HandleTypeDef huart2;
 
@@ -49,6 +51,9 @@ Encoder_t pendulum_encoder;
 volatile int32_t encoder_count;
 volatile float angle_deg;
 volatile float angle_rad;
+volatile int32_t rail_steps = -1;
+volatile int32_t rail_length_steps = -1;
+volatile HAL_StatusTypeDef rail_status = HAL_OK;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -56,6 +61,7 @@ void SystemClock_Config(void);
 static void MX_GPIO_Init(void);
 static void MX_USART2_UART_Init(void);
 static void MX_TIM2_Init(void);
+static void MX_TIM16_Init(void);
 /* USER CODE BEGIN PFP */
 
 /* USER CODE END PFP */
@@ -96,7 +102,9 @@ int main(void)
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   MX_TIM2_Init();
+  MX_TIM16_Init();
   /* USER CODE BEGIN 2 */
+  Rail_Init();
   if (Encoder_Init(&pendulum_encoder, &htim2, 2000) != HAL_OK)
   {
       Error_Handler();
@@ -106,16 +114,37 @@ int main(void)
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
+  uint32_t last_update = HAL_GetTick();
+  GPIO_PinState last_button = GPIO_PIN_RESET;
   while (1)
   {
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    Encoder_Update(&pendulum_encoder);
-    encoder_count = Encoder_GetCount(&pendulum_encoder);
-    angle_deg     = Encoder_GetAngleDeg(&pendulum_encoder);
-    angle_rad     = Encoder_GetAngleRad(&pendulum_encoder);
-    HAL_Delay(10);
+    // B1 запускает калибровку. При включении каретка стоит.
+    GPIO_PinState button = HAL_GPIO_ReadPin(B1_GPIO_Port, B1_Pin);
+    if (last_button == GPIO_PIN_SET && button == GPIO_PIN_RESET && rail_status != HAL_BUSY)
+    {
+      Rail_StartCalibration();
+      rail_status = HAL_BUSY;
+    }
+    last_button = button;
+
+    if (rail_status == HAL_BUSY)
+    {
+      rail_status = Rail_Update();
+    }
+    rail_steps = rail_position();
+    rail_length_steps = rail_length();
+
+    if (HAL_GetTick() - last_update >= 10U)
+    {
+      last_update = HAL_GetTick();
+      Encoder_Update(&pendulum_encoder);
+      encoder_count = Encoder_GetCount(&pendulum_encoder);
+      angle_deg     = Encoder_GetAngleDeg(&pendulum_encoder);
+      angle_rad     = Encoder_GetAngleRad(&pendulum_encoder);
+    }
   }
   /* USER CODE END 3 */
 }
@@ -208,6 +237,42 @@ static void MX_TIM2_Init(void)
 
 }
 
+// TIM16: 72 МГц / 72 = 1 МГц. Один отсчёт занимает 1 мкс.
+static void MX_TIM16_Init(void)
+{
+  TIM_OC_InitTypeDef channel = {0};
+
+  __HAL_RCC_TIM16_CLK_ENABLE();
+  htim16.Instance = TIM16;
+  htim16.Init.Prescaler = 71;
+  htim16.Init.CounterMode = TIM_COUNTERMODE_UP;
+  htim16.Init.Period = 999;
+  htim16.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
+  htim16.Init.RepetitionCounter = 0;
+  if (HAL_TIM_PWM_Init(&htim16) != HAL_OK)
+  {
+    Error_Handler();
+  }
+
+  // На дополнительном выходе CH1N первые 500 мкс низкий уровень.
+  channel.OCMode = TIM_OCMODE_PWM1;
+  channel.Pulse = 500;
+  channel.OCPolarity = TIM_OCPOLARITY_HIGH;
+  channel.OCNPolarity = TIM_OCNPOLARITY_HIGH;
+  if (HAL_TIM_PWM_ConfigChannel(&htim16, &channel, TIM_CHANNEL_1) != HAL_OK)
+  {
+    Error_Handler();
+  }
+
+  GPIO_InitTypeDef gpio = {0};
+  gpio.Pin = STEP_Pin;
+  gpio.Mode = GPIO_MODE_AF_PP;
+  gpio.Pull = GPIO_PULLDOWN;
+  gpio.Speed = GPIO_SPEED_FREQ_LOW;
+  gpio.Alternate = GPIO_AF1_TIM16;
+  HAL_GPIO_Init(STEP_GPIO_Port, &gpio);
+}
+
 /**
   * @brief USART2 Initialization Function
   * @param None
@@ -276,6 +341,19 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(LD2_GPIO_Port, &GPIO_InitStruct);
+
+  GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Pin = LS1_OUT_Pin;
+  HAL_GPIO_Init(LS1_OUT_GPIO_Port, &GPIO_InitStruct);
+  GPIO_InitStruct.Pin = LS2_OUT_Pin;
+  HAL_GPIO_Init(LS2_OUT_GPIO_Port, &GPIO_InitStruct);
+
+  HAL_GPIO_WritePin(DIR_GPIO_Port, DIR_Pin, GPIO_PIN_RESET);
+  GPIO_InitStruct.Pin = DIR_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  HAL_GPIO_Init(DIR_GPIO_Port, &GPIO_InitStruct);
 
   /* USER CODE BEGIN MX_GPIO_Init_2 */
 
